@@ -1,4 +1,4 @@
-/* Kampagnenwerk · Portal-Pilot · Interaktionen (Demo, ohne Server) */
+/* Kampagnenfeuerwerk · Portal-Pilot · Interaktionen (Demo, ohne Server) */
 (function () {
   "use strict";
 

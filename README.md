@@ -1,4 +1,4 @@
-# Kampagnenwerk · Portal-Pilot
+# Kampagnenfeuerwerk · Portal-Pilot
 
 Pilot-Demonstration einer Plattform für gemeinsame, gleichzeitige Kosmetik-Kampagnen
 in unabhängigen Apotheken. Statische Website ohne Server, alle Inhalte sind
